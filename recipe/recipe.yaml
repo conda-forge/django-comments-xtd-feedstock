@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: 2.10.13
+  version: "2.10.14"
 
 package:
   name: django-comments-xtd
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/django-comments-xtd/django_comments_xtd-${{ version }}.tar.gz
-  sha256: a6a971971a581e65eaa3a770ac6e08af4ee80ae6c5c00b7b60560583eb38540e
+  sha256: 0a51d1a864c2dca9d1fcc97dc0ad0dd94b068eb12b93d0e7474e37536e6b600b
 
 build:
   number: 0
